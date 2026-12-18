@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;0,900;1,400&family=Roboto+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Roboto", system-ui, -apple-system, sans-serif;
+  --font-sans: "Roboto", system-ui, -apple-system, sans-serif;
+  --font-mono: "Roboto Mono", monospace;
+  
+  --color-primary-50: #f0fdf4;
+  --color-primary-100: #dcfce7;
+  --color-primary-500: #116530;
+  --color-primary-600: #0c4a23;
+  
+  --color-accent-amber: #e5a114;
+  --color-accent-teal: #116530;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-[#fafbf9] text-[#1f2922] antialiased selection:bg-amber-200 selection:text-emerald-950;
+  }
+}
+
+#printable-letter-sheet,
+#printable-letter-sheet .font-serif {
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+@media print {
+  @page {
+    margin: 12mm;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-reset {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: none !important;
+    width: 100% !important;
+  }
+  #printable-letter-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+    max-width: none !important;
+  }
+}
+

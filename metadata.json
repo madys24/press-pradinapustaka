@@ -1,0 +1,6 @@
+{
+  "name": "Pradina Pustaka",
+  "description": "Platform Penerbitan Buku Akademis, Monograf, Buku Ajar & Kolaborasi untuk Dosen, Peneliti, dan Mahasiswa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
